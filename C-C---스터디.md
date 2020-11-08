@@ -1,0 +1,6 @@
+# Study
+스터디에 사용하는 과제 목록입니다. 각 과제의 **Commit ID**도 남겨 두었습니다. 이를 확인하셔서 연습해주시기 바랍니다.
+
+## List
+- [000. Hello World!](https://github.com/zizaksa/prac-cpp/tree/master/assignments/000.%20Hello%20World)
+  - `33c56cca049331b5965792a14cd302e6e3ca5243`
