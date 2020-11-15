@@ -3,4 +3,7 @@
 
 ## List
 - [000. Hello World!](https://github.com/zizaksa/prac-cpp/tree/master/assignments/000.%20Hello%20World)
-  - `33c56cca049331b5965792a14cd302e6e3ca5243`
+  - ID: `33c56cca049331b5965792a14cd302e6e3ca5243`
+
+- [001. Basic Data Structure - Vector](https://github.com/zizaksa/prac-cpp/tree/master/assignments/001.%20Basic%20Data%20Structure%20-%20Vector)
+  - ID: `758ea4974d5d34d95a6d775071a89b671b65e9f9`
