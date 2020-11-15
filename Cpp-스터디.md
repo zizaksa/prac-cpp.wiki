@@ -7,3 +7,6 @@
 
 - [001. Basic Data Structure - Vector](https://github.com/zizaksa/prac-cpp/tree/master/assignments/001.%20Basic%20Data%20Structure%20-%20Vector)
   - ID: `758ea4974d5d34d95a6d775071a89b671b65e9f9`
+
+- [002. Basic Data Structure - Stack]
+  - ID: `d25964d659eb143e671626967855bac6cc0518c6`
